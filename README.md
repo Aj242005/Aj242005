@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Akshit+Jain+%F0%9F%91%8B;3rd+Year+CS+(AI%2FML)+%40+MAIT+Delhi;Agentic+AI+%7C+Multi-Agent+Systems+%7C+LLMs;Researcher+%E2%9C%A6+Builder+%E2%9C%A6+Open+Source)](https://github.com/Aj242005)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Akshit+Jain+%F0%9F%91%8B;4th+Year+CS+(AI%2FML)+%40+MAIT+Delhi;Agentic+AI+%7C+Multi-Agent+Systems+%7C+LLMs;Researcher+%E2%9C%A6+Builder+%E2%9C%A6+Open+Source)](https://github.com/Aj242005)
 
 <br/>
 
